@@ -5,10 +5,14 @@ import VisorCore
 struct VisorApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) private var delegate
 
+    // @msiav, 2026-12-28: present tools requested by Shortcuts.
+    @ObservedObject private var aperture = ApertureRouter.shared
+
     var body: some Scene {
         WindowGroup {
             // A computer's code read by the Camera app comes as visor://link/?c=…
             Screens().ignoresSafeArea().onOpenURL { AppLifeKt.appOpened(url: $0.absoluteString) }
+                .sheet(item: $aperture.page) { AperturePanel(page: $0) }
         }
     }
 }
