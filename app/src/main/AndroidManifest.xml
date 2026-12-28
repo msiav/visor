@@ -106,6 +106,9 @@
         android:theme="@style/Theme.Visor"
         android:usesCleartextTraffic="true">
 
+        <!-- @msiav 2026-12-28: private preview panel -->
+        <activity android:name=".ApertureActivity" android:exported="false" />
+
         <activity
             android:name=".MainActivity"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|uiMode|locale|layoutDirection|density|fontScale|keyboard|keyboardHidden|navigation"
