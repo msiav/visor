@@ -1,3 +1,18 @@
+# Visor · Independent fork by [@msiav](https://github.com/msiav)
+
+Based on [macedonga/visor](https://github.com/macedonga/visor). Credit for the app belongs to the original contributors. On 28 December 2026, @msiav added this quick-start guide. The app code is unchanged. The downloads and support channels in the original guide below belong to the upstream project.
+
+### Before you pair your glasses
+
+| What do you want to do? | Where to start |
+|---|---|
+| Check compatibility | You need Android 12+ or iOS 17+ and a Meta account for setup. Check [requirements](#requirements) for your glasses. |
+| Set up the phone app | Follow [installation](#install). Have your Meta password or email code ready. Passkeys are unsupported during setup. |
+| Choose an assistant | Review [what gets sent](#what-it-sends-and-where) before asking a question. With Muse, this can include photos and audio. |
+| Connect a computer | See [desktop setup](#visor-for-your-computer) for Windows, macOS and Linux. |
+
+---
+
 <p align="center">
   <img src="docs/banner.png" alt="Visor: a de-metaified Meta Glasses client" width="100%">
 </p>
