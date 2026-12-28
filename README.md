@@ -1,4 +1,4 @@
-# Aperture · Visor for Android
+# Aperture · Visor for Android and iOS
 
 An independent [Visor](https://github.com/macedonga/visor) fork maintained by [@msiav](https://github.com/msiav). Original app by macedonga and contributors. AGPL-3.0.
 
@@ -6,9 +6,11 @@ An independent [Visor](https://github.com/macedonga/visor) fork maintained by [@
 
 Tips are optional and unlock no features. Wise tips go to the fork maintainer.
 
-### Android developer preview
+### Android and iOS developer preview
 
-[Explore the preview branch](https://github.com/msiav/visor/tree/aperture-preview) for the permission panel, local scratchpad, phone voice shortcuts and Tailscale model service check. These changes have not been built or tested on hardware. Main contains the original app code. Downloads below are upstream builds and do not include Aperture.
+[Explore the preview branch](https://github.com/msiav/visor/tree/aperture-preview) for Android permission checks and custom voice phrases, plus a scratchpad and Tailscale service check on both platforms. These changes have not been built or tested on hardware. Main contains the original app code. Downloads below are upstream builds and do not include Aperture.
+
+**iPhone preview** · Build the [preview source](https://github.com/msiav/visor/tree/aperture-preview/iosApp) with XcodeGen and the shared Kotlin framework. In Shortcuts, look under Visor for Open Aperture Scratchpad or Open Aperture Server Check. Suggested Siri phrases are “Open scratchpad in Visor” and “Open server check in Visor”. The latter opens a form. Enter your own machine.tailnet.ts.net and tap Check service to request /v1/models. No model inference is tested. Save the single local note before closing. It stays separate from Visor’s diary. Existing iPhone permissions and voice notes are unchanged. Swift type-checked in isolation for iOS 17. Full build, Siri and device tests pending.
 
 Fork guide and funding changes by @msiav, 28 December 2026.
 
