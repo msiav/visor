@@ -12,6 +12,22 @@ Tips are optional and unlock no features. Wise tips go to the fork maintainer.
 
 Fork guide and funding changes by @msiav, 28 December 2026.
 
+### Try the Android preview
+
+Build this branch using the [source instructions](#build-from-source). Use a separate test device if you already have Visor. The package ID is shared with upstream and a different signing key can prevent installation. Do not uninstall a working copy to test this.
+
+Long-press the Visor icon and choose **Aperture**. This is a phone panel. It adds no glasses wake word.
+
+| Check | Expected result |
+|---|---|
+| Permissions | Change a permission in Android settings and return. The list should refresh. This is not a network log. |
+| Local memory | Save a test note, reopen, forget it and reopen. The note should disappear. App-private preferences are not separately encrypted. Never store secrets here. |
+| Voice | Save two distinct phrases. With microphone access and offline speech installed, tap Listen once. Each phrase should open the correct screen. Try an unrelated phrase too. |
+| Private model | With your VPN connected, enter your own machine.tailnet.ts.net hostname. The panel checks HTTPS /v1/models. A 401 or 403 indicates restricted access. A 200 alone does not prove inference works. |
+| Hermes | Use Visor’s existing assistant provider settings for Hermes or an OpenAI-compatible server. Test a harmless prompt before enabling tools. The panel does not configure the server or send the scratchpad. |
+
+**GrapheneOS test plan · unverified.** Record OS build, phone, launcher and glasses firmware. Test permission refresh, pairing, import and reconnect separately. Repeat the model check with Network permission disabled. Confirm manual navigation still works without a speech service. Keep account details, device identifiers and private hostnames out of public reports.
+
 ### Before you pair your glasses
 
 | What do you want to do? | Where to start |
