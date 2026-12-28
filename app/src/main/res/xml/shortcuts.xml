@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- @msiav 2026-12-28 -->
+    <shortcut android:shortcutId="aperture" android:enabled="true"
+        android:icon="@mipmap/ic_launcher" android:shortcutShortLabel="@string/aperture_label">
+        <intent android:action="android.intent.action.VIEW"
+            android:targetClass="com.macedonga.visor.MainActivity"
+            android:targetPackage="com.macedonga.visor">
+            <extra android:name="open" android:value="aperture" />
+        </intent>
+    </shortcut>
     <shortcut
         android:shortcutId="live"
         android:enabled="true"
