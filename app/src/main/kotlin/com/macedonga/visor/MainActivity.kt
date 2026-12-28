@@ -115,6 +115,11 @@ class MainActivity : ComponentActivity() {
 
     // The update notification comes here, not to the browser: a PendingIntent stays explicit.
     private fun take(open: String) {
+        // @msiav 2026-12-28: launcher shortcut to the preview panel.
+        if (open == "aperture") {
+            startActivity(Intent(this, ApertureActivity::class.java))
+            return
+        }
         if (open == OPEN_UPDATE) updates.newer.value?.let { openLink(this, it.url) } else opens.trySend(open)
     }
 
