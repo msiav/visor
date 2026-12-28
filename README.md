@@ -1,6 +1,16 @@
-# Visor · Independent fork by [@msiav](https://github.com/msiav)
+# Aperture · Visor for Android
 
-Based on [macedonga/visor](https://github.com/macedonga/visor). Credit for the app belongs to the original contributors. On 28 December 2026, @msiav added this quick-start guide. The app code is unchanged. The downloads and support channels in the original guide below belong to the upstream project.
+An independent [Visor](https://github.com/macedonga/visor) fork maintained by [@msiav](https://github.com/msiav). Original app by macedonga and contributors. AGPL-3.0.
+
+**[♥ Support this fork on Wise](https://wise.com/pay/me/sama896)** · [Support the original developer](https://paypal.me/macedonga)
+
+Tips are optional and unlock no features. Wise tips go to the fork maintainer.
+
+### Android developer preview
+
+[Explore the preview branch](https://github.com/msiav/visor/tree/aperture-preview) for the permission panel, local scratchpad, phone voice shortcuts and Tailscale model service check. These changes have not been built or tested on hardware. Main contains the original app code. Downloads below are upstream builds and do not include Aperture.
+
+Fork guide and funding changes by @msiav, 28 December 2026.
 
 ### Before you pair your glasses
 
